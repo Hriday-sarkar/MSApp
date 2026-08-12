@@ -227,7 +227,6 @@ MSApp/
 │
 ├── MSApp.exe
 ├── README.md
-└── project.yml
 ```
 
 The repository intentionally contains only the files required for demonstration and documentation.
